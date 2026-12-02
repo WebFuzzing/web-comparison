@@ -1,2 +1,0 @@
-searchwidget
-["searchtitle"]
